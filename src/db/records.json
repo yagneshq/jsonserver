@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "id": "2dd5",
+      "name": "Price Walldf",
+      "dateOfBirth": "1987-04-05",
+      "city": "Ballarat",
+      "state": "Victoria",
+      "country": "Australia",
+      "hobby": {
+        "reading": true,
+        "dancing": false
+      },
+      "gender": "male",
+      "phone": "2211221122",
+      "email": "qovytexaf@mailinator.com",
+      "address": "In fugiat consequunt"
+    },
+    {
+      "id": "7e2f",
+      "name": "Ulysses Hicks",
+      "dateOfBirth": "1970-02-15",
+      "city": "Geelong",
+      "state": "Victoria",
+      "country": "Australia",
+      "hobby": {
+        "reading": false,
+        "dancing": true
+      },
+      "gender": "male",
+      "phone": "2223332222",
+      "email": "lomowajun@mailinator.com",
+      "address": "In cupiditate est d"
+    }
+  ]
+}

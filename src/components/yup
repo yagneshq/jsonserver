@@ -1,0 +1,17 @@
+ const registrationSchema = Yup.object().shape({
+    name: Yup.string()
+      .min(2, "too short")
+      .max(29, "big !!")
+      .required(" name is required  "),
+    dateOfBirth: Yup.date().required(" date of birth is needed"),
+    city: Yup.string().required("city needed"),
+    state: Yup.string().required("state requied"),
+    country: Yup.string().required("country required"),
+
+    gender: Yup.string().required("please select gender mendatory"),
+    email: Yup.string().email("Invalid email"),
+    address: Yup.string()
+      .required("enter adress")
+      .min(2, "atleast write 2 chars")
+      .max(500, "not more than 500 chars"),
+  });
